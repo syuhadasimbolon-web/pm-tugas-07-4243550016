@@ -1,9 +1,10 @@
-# Planner Tugas Kuliah
+# Tugas Rutin 7 — Planner Tugas Kuliah
 
 **Pemrograman Mobile – Pertemuan 7**
 
 **Nama:** Syuhada Simbolon  
 **NIM:** 4243550016  
+**Kelas:** PSIK 24D  
 **Universitas:** Universitas Negeri Medan
 
 ## Deskripsi Aplikasi
@@ -27,6 +28,50 @@ Filter tugas dikelola menggunakan `setState()` karena hanya memengaruhi tampilan
 - Statistik total, aktif, selesai, dan persentase penyelesaian.
 - Badge jumlah tugas aktif.
 - Navigasi menggunakan `go_router`.
+
+## Dokumentasi Tampilan Aplikasi
+
+Tiga tangkapan layar berikut sudah tersedia di direktori `screenshot/` repository ini.
+
+### 1. Halaman Daftar Tugas
+
+Menampilkan daftar tugas, filter status, serta tombol untuk menambahkan tugas baru.
+
+![Halaman Daftar Tugas](screenshot/01_daftar_tugas.png.jpeg)
+
+### 2. Halaman Tambah Tugas
+
+Formulir untuk memasukkan judul, mata kuliah, dan batas waktu tugas.
+
+![Halaman Tambah Tugas](screenshot/02_form_tambah.png.jpeg)
+
+### 3. Halaman Statistik
+
+Menampilkan ringkasan total tugas, tugas aktif, tugas selesai, dan persentase penyelesaian.
+
+![Halaman Statistik](screenshot/03_statistik.png.jpeg)
+
+## Teknologi
+
+- Flutter dan Dart
+- Material Design 3
+- Provider (`ChangeNotifier`)
+- `go_router`
+
+## Cara Menjalankan
+
+Buka proyek melalui terminal atau VS Code, kemudian jalankan:
+
+```bash
+flutter pub get
+flutter run
+```
+
+Untuk menjalankan pengujian:
+
+```bash
+flutter test
+```
 
 ## Pengujian
 
@@ -53,5 +98,4 @@ flowchart TD
 
 ### Penjelasan Alur
 
-Ketika pengguna menambahkan, menyelesaikan, atau menghapus tugas, aplikasi memanggil metode yang sesuai pada TugasModel. Setelah data berubah, notifyListeners() memberi tahu widget yang mendengarkan Provider. Widget kemudian membangun ulang bagian tampilan yang membutuhkan data terbaru, seperti daftar tugas, badge jumlah tugas aktif, dan statistik penyelesaian.
-  
+Ketika pengguna menambahkan, menyelesaikan, atau menghapus tugas, aplikasi memanggil metode yang sesuai pada `TugasModel`. Setelah data berubah, `notifyListeners()` memberi tahu widget yang mendengarkan Provider. Widget kemudian membangun ulang bagian tampilan yang membutuhkan data terbaru, seperti daftar tugas, badge jumlah tugas aktif, dan statistik penyelesaian.
